@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>grid-layout</title>
+    <style>
+        .container{
+            display: grid;
+            grid-template-columns: repeat(4,500px);
+            grid-auto-columns: minmax(200px,500px) ;
+            grid-gap: 20px;
+        }
+        .item{
+            background-color: blueviolet;
+            color: rgb(185, 190, 18);
+            border: 3px solid rgb(12, 12, 5);
+        
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+            <div class="item"> Box 1 Lorem, ipsum dolor sit amet consectetur adipisicing elit. Labore officia dolorum unde numquam quibusdam ratione maiores quasi dolore assumenda fugiat repellat, consequatur, harum rem veniam porro. Ex eius dolor itaque?
+            Amet, repudiandae aspernatur explicabo ullam ipsam dicta rem enim sunt cumque eveniet eum rerum doloribus illo fuga animi possimus dolorum excepturi non in libero odit quod facilis. Aut, doloremque officiis.
+            Neque incidunt soluta repudiandae delectus nisi natus voluptatem ea, repellendus corporis, itaque explicabo, distinctio consequatur quibusdam! Quae aut optio neque corrupti. Asperiores, nihil consectetur doloremque ab repellendus quasi ipsum dignissimos.</div>
+            <div class="item">Box 2</div>
+            <div class="item">Box 3</div>
+            <div class="item">Box 4</div>
+            <div class="item">Box 5</div>
+            <div class="item">Box 6</div>
+            <div class="item">Box 7</div>
+            <div class="item">Box 8</div>
+        </div>
+</body>
+</html>
